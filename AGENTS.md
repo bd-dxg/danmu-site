@@ -42,6 +42,10 @@ curl.exe -sIL -o NUL -w "%{http_code}`n" "<直链>"
 
 `releases/latest` 只适合当「历史版本 / 所有版本」入口，不是直接下载——GitHub 的 `/releases/latest/download/<文件名>` 用不了，因为资产文件名里带版本号。
 
+### 隐私声明
+
+`docs/privacy.md` 是 `/privacy`，nav、页脚、两款落地页的「数据与隐私」区块都指向它。这页里没有版本号，发版不用动；但**功能变化导致数据处理方式改变时要同步改它**（新增联网请求、换存储位置、改加密方式、加/去开关），并把顶部的生效日期改成当天。
+
 ### 其他多处同步的值
 
 - **仓库地址**：`data/*.ts` 的 `REPO_URL`、`LandingProducts.vue`、`docs/*.md` 的 action 链接（hero 第二个 action 指向各自 GitHub 仓库）

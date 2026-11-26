@@ -180,10 +180,11 @@ export const privacy = {
       body: '不收集任何信息，不上传日志。没有埋点、没有统计 SDK。',
     },
     {
-      title: '唯一的对外请求',
-      body: '开启朗读后，弹幕文字会发往微软 Edge TTS 服务合成语音；关掉朗读开关就停。',
+      title: '朗读才把弹幕送出去',
+      body: '开启朗读后，弹幕文字会发往微软 Edge TTS 服务合成语音，关掉开关就停。除此之外只有连直播间和检查更新会联网。',
     },
   ],
+  more: { text: '完整隐私声明：联网时机、本机存了什么、怎么删干净', link: '/privacy' },
 }
 
 export const download = {

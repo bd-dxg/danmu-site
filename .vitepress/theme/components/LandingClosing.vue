@@ -3,7 +3,12 @@ import ScrollReveal from './ScrollReveal.vue'
 
 // 数据与隐私 + 下载 CTA。文案在 theme/data/<产品>.ts 里，这里只渲染
 defineProps<{
-  privacy: { eyebrow: string; title: string; items: { title: string; body: string }[] }
+  privacy: {
+    eyebrow: string
+    title: string
+    items: { title: string; body: string }[]
+    more?: { text: string; link: string }
+  }
   download: {
     eyebrow: string
     title: string
@@ -39,6 +44,12 @@ defineProps<{
           </article>
         </ScrollReveal>
       </div>
+
+      <ScrollReveal v-if="privacy.more">
+        <p class="privacy__more">
+          <a :href="privacy.more.link">{{ privacy.more.text }}</a>
+        </p>
+      </ScrollReveal>
     </div>
   </section>
 
@@ -92,6 +103,21 @@ defineProps<{
 </template>
 
 <style scoped>
+.privacy__more {
+  margin: 1.75rem 0 0;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.privacy__more a {
+  color: var(--bd-pink-ink);
+  text-decoration: none;
+}
+
+.privacy__more a:hover {
+  text-decoration: underline;
+}
+
 .cta {
   overflow: hidden;
   border: 1px solid var(--bd-border);

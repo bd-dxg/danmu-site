@@ -46,17 +46,18 @@ export default defineConfig({
     nav: [
       { text: 'bili-danmu', link: '/bili-danmu' },
       { text: 'douyin-danmu', link: '/douyin-danmu' },
+      { text: '隐私声明', link: '/privacy' },
     ],
 
     socialLinks: [{ icon: 'github', link: 'https://github.com/bd-dxg' }],
 
-    outline: false,
+    outline: { level: [2, 3], label: '本页目录' },
     returnToTopLabel: '回到顶部',
     docFooter: { prev: false, next: false },
 
     footer: {
       message:
-        'bili-danmu 与 douyin-danmu 均以 <a href="https://github.com/bd-dxg/douyin-danmu/blob/main/LICENSE" target="_blank" rel="noreferrer">GNU GPL v3</a> 开源',
+        'bili-danmu 与 douyin-danmu 均以 <a href="https://github.com/bd-dxg/douyin-danmu/blob/main/LICENSE" target="_blank" rel="noreferrer">GNU GPL v3</a> 开源 · <a href="/privacy">隐私声明</a>',
       copyright: 'Copyright © 2025 bd-dxg',
     },
   },
